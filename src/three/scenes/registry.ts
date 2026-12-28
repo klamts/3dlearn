@@ -2,6 +2,7 @@ import { ScenarioId } from '../../types/scenario';
 import { BuiltScenarioScene, SceneBuildContext } from '../helpers';
 import { buildBinturongScene } from './binturongScene';
 import { buildBlackoutScene } from './blackoutScene';
+import { buildBloomsTaxonomyScene } from './bloomsTaxonomyScene';
 import { buildBridgeScene } from './bridgeScene';
 import { buildChoirHarmonyScene } from './choirHarmonyScene';
 import { buildClothesFoldedDrawerScene } from './clothesFoldedDrawerScene';
@@ -87,4 +88,5 @@ export const SCENE_REGISTRY: Record<ScenarioId, SceneFactory> = {
   request_retrieve_neatly: buildRequestRetrieveNeatlyScene,
   tie_up_neatly: buildTieUpNeatlyScene,
   spices_organized_alphabetically: buildSpicesAlphabeticallyScene,
+  blooms_taxonomy: buildBloomsTaxonomyScene,
 };

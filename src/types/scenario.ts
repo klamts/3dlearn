@@ -36,7 +36,8 @@ export type ScenarioId =
   | 'pile_clean_clothes'
   | 'request_retrieve_neatly'
   | 'tie_up_neatly'
-  | 'spices_organized_alphabetically';
+  | 'spices_organized_alphabetically'
+  | 'blooms_taxonomy';
 
 export type ScenarioCategory = 'nature' | 'incident' | 'journey';
 
